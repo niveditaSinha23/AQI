@@ -1,0 +1,32 @@
+{
+  "name": "air-quality-insight",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "fetch-data": "node scripts/fetch-air-quality.mjs",
+    "prepare-features": "node scripts/prepare-features.mjs",
+    "train-model": "node scripts/train-model.mjs",
+    "refresh-data": "npm run fetch-data && npm run prepare-features && npm run train-model"
+  },
+  "dependencies": {
+    "date-fns": "^4.1.0",
+    "ml-random-forest": "^2.1.0",
+    "next": "^16.2.6",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "recharts": "^3.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.6",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}

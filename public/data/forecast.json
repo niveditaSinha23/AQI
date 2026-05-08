@@ -1,0 +1,92 @@
+[
+  {
+    "city": "Delhi",
+    "generatedAt": "2026-05-08T09:11:47.930Z",
+    "latestAqi": 233.33,
+    "forecast7d": 268,
+    "forecast30d": 380,
+    "trend": "Worsening",
+    "confidence": 0.65
+  },
+  {
+    "city": "Mumbai",
+    "generatedAt": "2026-05-08T09:11:47.931Z",
+    "latestAqi": 236.67,
+    "forecast7d": 233,
+    "forecast30d": 223,
+    "trend": "Stable",
+    "confidence": 0.65
+  },
+  {
+    "city": "Kolkata",
+    "generatedAt": "2026-05-08T09:11:47.931Z",
+    "latestAqi": 280,
+    "forecast7d": 302,
+    "forecast30d": 373,
+    "trend": "Worsening",
+    "confidence": 0.64
+  },
+  {
+    "city": "Chennai",
+    "generatedAt": "2026-05-08T09:11:47.932Z",
+    "latestAqi": 223.33,
+    "forecast7d": 243,
+    "forecast30d": 310,
+    "trend": "Worsening",
+    "confidence": 0.68
+  },
+  {
+    "city": "Bengaluru",
+    "generatedAt": "2026-05-08T09:11:47.933Z",
+    "latestAqi": 263.33,
+    "forecast7d": 295,
+    "forecast30d": 398,
+    "trend": "Worsening",
+    "confidence": 0.64
+  },
+  {
+    "city": "Hyderabad",
+    "generatedAt": "2026-05-08T09:11:47.933Z",
+    "latestAqi": 256.67,
+    "forecast7d": 261,
+    "forecast30d": 274,
+    "trend": "Stable",
+    "confidence": 0.67
+  },
+  {
+    "city": "Ahmedabad",
+    "generatedAt": "2026-05-08T09:11:47.934Z",
+    "latestAqi": 260,
+    "forecast7d": 250,
+    "forecast30d": 216,
+    "trend": "Improving",
+    "confidence": 0.68
+  },
+  {
+    "city": "Pune",
+    "generatedAt": "2026-05-08T09:11:47.935Z",
+    "latestAqi": 176.67,
+    "forecast7d": 170,
+    "forecast30d": 149,
+    "trend": "Stable",
+    "confidence": 0.68
+  },
+  {
+    "city": "Jaipur",
+    "generatedAt": "2026-05-08T09:11:47.936Z",
+    "latestAqi": 260,
+    "forecast7d": 265,
+    "forecast30d": 281,
+    "trend": "Stable",
+    "confidence": 0.7
+  },
+  {
+    "city": "Lucknow",
+    "generatedAt": "2026-05-08T09:11:47.936Z",
+    "latestAqi": 302.31,
+    "forecast7d": 311,
+    "forecast30d": 339,
+    "trend": "Worsening",
+    "confidence": 0.72
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "city": "Delhi",
+    "state": "Delhi",
+    "station": "Delhi Central",
+    "timestamp": "2026-05-08T09:11:04.625Z",
+    "pm25": 43,
+    "pm10": 43,
+    "no2": 17,
+    "so2": 10
+  },
+  {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "station": "Mumbai Central",
+    "timestamp": "2026-05-08T09:11:04.625Z",
+    "pm25": 69,
+    "pm10": 74,
+    "no2": 32,
+    "so2": 18
+  },
+  {
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "station": "Kolkata Central",
+    "timestamp": "2026-05-08T09:11:04.625Z",
+    "pm25": 52,
+    "pm10": 53,
+    "no2": 18,
+    "so2": 10
+  },
+  {
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "station": "Chennai Central",
+    "timestamp": "2026-05-08T09:11:04.625Z",
+    "pm25": 84,
+    "pm10": 90,
+    "no2": 36,
+    "so2": 20
+  },
+  {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "station": "Bengaluru Central",
+    "timestamp": "2026-05-08T09:11:04.625Z",
+    "pm25": 112,
+    "pm10": 123,
+    "no2": 52,
+    "so2": 29
+  },
+  {
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "station": "Hyderabad Central",
+    "timestamp": "2026-05-08T09:11:04.625Z",
+    "pm25": 80,
+    "pm10": 85,
+    "no2": 29,
+    "so2": 16
+  },
+  {
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "station": "Ahmedabad Central",
+    "timestamp": "2026-05-08T09:11:04.625Z",
+    "pm25": 120,
+    "pm10": 132,
+    "no2": 52,
+    "so2": 29
+  },
+  {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "station": "Pune Central",
+    "timestamp": "2026-05-08T09:11:04.625Z",
+    "pm25": 116,
+    "pm10": 126,
+    "no2": 47,
+    "so2": 26
+  },
+  {
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "station": "Jaipur Central",
+    "timestamp": "2026-05-08T09:11:04.625Z",
+    "pm25": 119,
+    "pm10": 129,
+    "no2": 47,
+    "so2": 26
+  },
+  {
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "station": "Lucknow Central",
+    "timestamp": "2026-05-08T09:11:04.625Z",
+    "pm25": 79,
+    "pm10": 80,
+    "no2": 18,
+    "so2": 10
+  }
+]

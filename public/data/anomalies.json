@@ -1,0 +1,154 @@
+[
+  {
+    "city": "Ahmedabad",
+    "timestamp": "2026-05-06T09:11:04.625Z",
+    "aqiScore": 120,
+    "zScore": -2.21,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Jaipur",
+    "timestamp": "2026-05-03T09:11:04.625Z",
+    "aqiScore": 160,
+    "zScore": -2.03,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Ahmedabad",
+    "timestamp": "2026-05-01T09:11:04.625Z",
+    "aqiScore": 123.33,
+    "zScore": -2.16,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Lucknow",
+    "timestamp": "2026-04-27T09:11:04.625Z",
+    "aqiScore": 173.33,
+    "zScore": -2.34,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Lucknow",
+    "timestamp": "2026-04-22T09:11:04.625Z",
+    "aqiScore": 173.33,
+    "zScore": -2.34,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Hyderabad",
+    "timestamp": "2026-04-16T09:11:04.625Z",
+    "aqiScore": 110,
+    "zScore": -2.03,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Lucknow",
+    "timestamp": "2026-04-16T09:11:04.625Z",
+    "aqiScore": 176.67,
+    "zScore": -2.27,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Hyderabad",
+    "timestamp": "2026-04-10T09:11:04.625Z",
+    "aqiScore": 106.67,
+    "zScore": -2.08,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Jaipur",
+    "timestamp": "2026-04-07T09:11:04.625Z",
+    "aqiScore": 150,
+    "zScore": -2.22,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Jaipur",
+    "timestamp": "2026-04-04T09:11:04.625Z",
+    "aqiScore": 150,
+    "zScore": -2.22,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Hyderabad",
+    "timestamp": "2026-03-31T09:11:04.625Z",
+    "aqiScore": 106.67,
+    "zScore": -2.08,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Jaipur",
+    "timestamp": "2026-03-27T09:11:04.625Z",
+    "aqiScore": 146.67,
+    "zScore": -2.28,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Lucknow",
+    "timestamp": "2026-03-24T09:11:04.625Z",
+    "aqiScore": 186.67,
+    "zScore": -2.05,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Jaipur",
+    "timestamp": "2026-03-17T09:11:04.625Z",
+    "aqiScore": 150,
+    "zScore": -2.22,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Hyderabad",
+    "timestamp": "2026-03-14T09:11:04.625Z",
+    "aqiScore": 110,
+    "zScore": -2.03,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Lucknow",
+    "timestamp": "2026-03-14T09:11:04.625Z",
+    "aqiScore": 180,
+    "zScore": -2.19,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Lucknow",
+    "timestamp": "2026-03-07T09:11:04.625Z",
+    "aqiScore": 183.33,
+    "zScore": -2.12,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Lucknow",
+    "timestamp": "2026-03-06T09:11:04.625Z",
+    "aqiScore": 166.67,
+    "zScore": -2.48,
+    "severity": "Medium",
+    "direction": "Drop"
+  },
+  {
+    "city": "Lucknow",
+    "timestamp": "2026-03-04T09:11:04.625Z",
+    "aqiScore": 163.33,
+    "zScore": -2.55,
+    "severity": "Medium",
+    "direction": "Drop"
+  }
+]
